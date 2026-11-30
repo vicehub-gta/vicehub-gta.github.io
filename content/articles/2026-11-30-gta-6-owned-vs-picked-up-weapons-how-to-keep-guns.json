@@ -1,0 +1,68 @@
+{
+  "slug": "gta-6-owned-vs-picked-up-weapons-how-to-keep-guns",
+  "title": "GTA 6 weapon ownership: why your picked-up guns disappear and how to keep them",
+  "category": "tips",
+  "date": "2026-11-30",
+  "order": 45,
+  "summary": "GTA 6 splits guns into owned, unowned and unique. Only owned guns survive getting Wasted or Busted and only they take attachments. Here is how to tell them apart, how to make a gun yours and where to store your loadout.",
+  "body": [
+    "You grab a rifle from a dead enemy, die five minutes later and it is gone. That is not a bug. GTA 6 tracks who owns each gun, and the rules decide what you keep.",
+    "## The three weapon types",
+    "- Owned (light blue icon): bought at Ammu-Nation or given to you for good by a mission or reward. These stay in your collection",
+    "- Unowned (white icon): enemy drops and guns you find in the world. You can use them, but they are temporary",
+    "- Unique (gold icon): special guns from certain locations, gang jobs, stores or questlines. Once collected they are permanent",
+    "## What you lose with unowned guns",
+    "- They are gone if you get Wasted or Busted",
+    "- They are gone if you drop them or swap them out for another gun",
+    "- You cannot put attachments on them",
+    "- You can park them in your own car's trunk for a while, but that does not make them yours",
+    "## How to make a gun yours",
+    "There is no way to register a picked-up gun. If you like a weapon you found, buy the same model at Ammu-Nation. Walk up to the clerk, focus on them with L2 (PS5) or LT (Xbox) and open the catalogue. You can pay with pocket cash or BuckMe.",
+    "## Carry limits and storage",
+    "- You carry four guns at once (two sidearms and two longarms), plus slots for melee, explosives and equipment",
+    "- Your personal vehicle's trunk works as a mobile gun rack: Triangle or Y at the back, hold L1 or LB to change your loadout",
+    "- Most Ammu-Nation stores have a green weapon locker where you manage your weapons and loadout",
+    "- Some garages, such as Shore Court and Paradise Garage, have lockers too",
+    "## Jason and Lucia",
+    "Buy a gun once and both characters get the base weapon. Attachments and loadouts are set per character, so kit out each one separately. Unique guns unlock for both.",
+    "## Quick tip",
+    "Do not waste cash on attachments early. Pick one owned rifle and one owned pistol you like, mod those, and treat every gun you pick up as disposable ammo."
+  ],
+  "sources": [
+    {
+      "label": "G2A News, GTA 6 full weapons guide: Ammu-Nation, loadouts, ownership, mods and storage, 20 Nov 2026",
+      "url": "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    },
+    {
+      "label": "Tech4Gamers, GTA 6 owned vs picked-up weapons explained, 25 Nov 2026",
+      "url": "https://gta.tech4gamers.com/gta-6/guides/owned-vs-picked-up-weapons/"
+    }
+  ],
+  "de": {
+    "title": "GTA 6 Waffenbesitz: Warum aufgesammelte Waffen verschwinden und wie du sie behältst",
+    "summary": "GTA 6 teilt Waffen in eigene, fremde und einzigartige ein. Nur eigene Waffen überstehen \"Wasted\" oder \"Busted\", und nur an sie kommen Aufsätze. So erkennst du den Unterschied, so machst du eine Waffe zu deiner und hier lagerst du dein Loadout.",
+    "body": [
+      "Du schnappst dir das Gewehr eines toten Gegners, stirbst fünf Minuten später und es ist weg. Das ist kein Bug. GTA 6 merkt sich, wem eine Waffe gehört, und danach richtet sich, was du behältst.",
+      "## Die drei Waffentypen",
+      "- Eigene Waffen (hellblaues Symbol): bei Ammu-Nation gekauft oder dauerhaft durch eine Mission oder Belohnung bekommen. Die bleiben in deiner Sammlung",
+      "- Fremde Waffen (weißes Symbol): Waffen von Gegnern und Funde in der Welt. Du kannst sie benutzen, aber nur vorübergehend",
+      "- Einzigartige Waffen (goldenes Symbol): besondere Waffen von bestimmten Orten, Gang-Jobs, Läden oder Questreihen. Einmal eingesammelt, gehören sie dir für immer",
+      "## Was du bei fremden Waffen verlierst",
+      "- Sie sind weg, wenn du \"Wasted\" oder \"Busted\" wirst",
+      "- Sie sind weg, wenn du sie fallen lässt oder gegen eine andere Waffe tauschst",
+      "- Du kannst keine Aufsätze anbringen",
+      "- Im Kofferraum deines eigenen Autos kannst du sie eine Weile lagern, dadurch gehören sie dir aber nicht",
+      "## So wird eine Waffe deine",
+      "Eine aufgesammelte Waffe registrieren geht nicht. Wenn dir eine gefällt, kauf dasselbe Modell bei Ammu-Nation. Geh zum Verkäufer, visier ihn mit L2 (PS5) oder LT (Xbox) an und öffne den Katalog. Bezahlen kannst du mit Bargeld oder BuckMe.",
+      "## Tragelimit und Lager",
+      "- Du trägst vier Schusswaffen gleichzeitig (zwei Pistolen-Slots, zwei für Langwaffen), dazu Plätze für Nahkampf, Sprengstoff und Ausrüstung",
+      "- Der Kofferraum deines eigenen Fahrzeugs ist dein mobiles Waffenlager: Dreieck oder Y am Heck, L1 oder LB halten, um das Loadout zu ändern",
+      "- Die meisten Ammu-Nation-Läden haben einen grünen Waffenschrank, an dem du Waffen und Loadout verwaltest",
+      "- Manche Garagen wie Shore Court und Paradise Garage haben auch einen Schrank",
+      "## Jason und Lucia",
+      "Kaufst du eine Waffe einmal, bekommen beide Figuren die Grundversion. Aufsätze und Loadouts gelten aber pro Figur, also rüstest du beide getrennt aus. Einzigartige Waffen schalten sich für beide frei.",
+      "## Kurzer Tipp",
+      "Steck am Anfang kein Geld in Aufsätze für alles. Such dir ein eigenes Gewehr und eine eigene Pistole aus, rüste die auf und sieh jede aufgesammelte Waffe als Wegwerf-Munition."
+    ]
+  }
+}
