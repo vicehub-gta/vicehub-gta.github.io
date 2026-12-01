@@ -23,12 +23,12 @@
     "## How to check your version",
     "- PS5: highlight GTA 6 on the home screen, press Options, then Information",
     "- Xbox Series X|S: the console installs updates automatically when it is online, so a restart of the game is usually enough",
-    "If you see 01.002.002 on PS5, or your Xbox shows no pending update, you are on the newest build.",
+    "Update 1 December: a newer patch arrived on 30 November. The current build is 01.003.000 on PS5 and 1.0.3.0 on Xbox Series X|S. Check for updates if you still see 01.002.002.",
     "## How to spot fake patch news",
     "- Real patches come with notes on Rockstar's support site",
     "- A date with no link to Rockstar is a red flag",
     "- Wait for the update to show up on your console before you trust a post",
-    "We will cover the next patch here as soon as Rockstar publishes notes for it."
+    "The next patch, Title Update 930.087.001, came on 30 November. It fixes progress blockers, stuck weather and many crashes, but Rockstar still lists no stuttering fix. Our article on the November 30 update has the details."
   ],
   "sources": [
     {
@@ -38,6 +38,10 @@
     {
       "label": "GTA6 Track, GTA 6 November 25 patch rumour is fake, 22 Nov 2026",
       "url": "https://www.gta6track.com/news/gta-6-november-25-patch-rumor-fake"
+    },
+    {
+      "label": "Rockstar Support, GTA VI Title Update 930.087.001 notes, 30 Nov 2026",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
   ],
   "de": {
@@ -61,12 +65,12 @@
       "## So prüfst du deine Version",
       "- PS5: GTA 6 auf dem Startbildschirm markieren, Options drücken, dann Informationen",
       "- Xbox Series X|S: Die Konsole lädt Updates online automatisch, meist reicht ein Neustart des Spiels",
-      "Steht auf der PS5 01.002.002 oder zeigt deine Xbox kein offenes Update, hast du die neueste Version.",
+      "Update 1. Dezember: Am 30. November kam ein neuerer Patch. Aktuell ist 01.003.000 auf der PS5 und 1.0.3.0 auf der Xbox Series X|S. Siehst du noch 01.002.002, such nach Updates.",
       "## So erkennst du Fake-Patch-News",
       "- Echte Patches haben Notes auf Rockstars Support-Seite",
       "- Ein Termin ohne Link zu Rockstar ist ein Warnsignal",
       "- Glaub einem Post erst, wenn das Update auf deiner Konsole auftaucht",
-      "Sobald Rockstar Notes für den nächsten Patch veröffentlicht, findest du sie hier."
+      "Der nächste Patch, Title Update 930.087.001, kam am 30. November. Er behebt Story-Blocker, hängendes Wetter und viele Abstürze, einen Fix gegen Ruckler nennt Rockstar aber weiterhin nicht. Alle Details stehen in unserem Artikel zum Update vom 30. November."
     ]
   }
 }
