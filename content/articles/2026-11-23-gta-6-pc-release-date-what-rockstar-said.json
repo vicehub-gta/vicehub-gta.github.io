@@ -7,9 +7,10 @@
   "summary": "GTA 6 is out on PS5 and Xbox Series X|S, but there is still no PC date. Here is what is official, what the reports say about early 2027, and what to ignore.",
   "body": [
     "GTA 6 has been out for four days on PS5 and Xbox Series X|S, and the number one question from everyone else is simple: when does it come to PC? As of 23 November 2026, the honest answer is that Rockstar has not announced a PC version, a date or even a release window.",
+    "Update 3 December 2026: Take-Two's latest GitHub takedown notices against unofficial PC ports mention \"Take-Two's commercial release\" of a PC build. That is the first official hint that a PC version is coming, but there is still no date or window. Details in our article on the takedown notices.",
     "## What is official",
     "- GTA 6 launched on 19 November 2026 on PS5 and Xbox Series X|S only",
-    "- Rockstar has not announced a PC version, a date or a window",
+    "- Rockstar has not announced a PC version, a date or a window. Take-Two's takedown notices from 1 December only mention a future commercial PC release",
     "- Take-Two boss Strauss Zelnick told Bloomberg in May 2026 that Rockstar usually launches GTA games on consoles first to serve its core audience. He did not give a PC date",
     "## What the reports say",
     "Several outlets cite a GamesBeat report, based on industry sources, that Rockstar is aiming for a PC release in the first quarter of 2027. Rockstar has not confirmed it, so treat it as a report, not a date. For comparison, GTA V needed about a year and a half to reach PC after its console launch, so an early 2027 PC version would be unusually fast for Rockstar.",
@@ -21,17 +22,28 @@
     "We will update this page as soon as Rockstar says anything official."
   ],
   "sources": [
-    {"label": "Vice, GTA 6 PC and Online release date explained, 20 Nov 2026", "url": "https://www.vice.com/en/article/gta-6-pc-online-release-date/"},
-    {"label": "PC Gamer, GTA 6 launch live coverage, 19 Nov 2026", "url": "https://www.pcgamer.com/games/live/news/grand-theft-auto-6-live-launch-coverage/"}
+    {
+      "label": "Vice, GTA 6 PC and Online release date explained, 20 Nov 2026",
+      "url": "https://www.vice.com/en/article/gta-6-pc-online-release-date/"
+    },
+    {
+      "label": "PC Gamer, GTA 6 launch live coverage, 19 Nov 2026",
+      "url": "https://www.pcgamer.com/games/live/news/grand-theft-auto-6-live-launch-coverage/"
+    },
+    {
+      "label": "GamesRadar+, GTA 6 PC \"commercial release\" mentioned by Take-Two in takedowns, 2 Dec 2026",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
+    }
   ],
   "de": {
     "title": "Kommt GTA 6 für den PC? Das hat Rockstar bisher wirklich gesagt",
     "summary": "GTA 6 ist auf PS5 und Xbox Series X|S draußen, aber für den PC gibt es noch immer kein Datum. Was offiziell ist, was die Berichte über Anfang 2027 sagen und was du ignorieren kannst.",
     "body": [
       "Seit vier Tagen läuft GTA 6 auf PS5 und Xbox Series X|S, und alle anderen fragen sich vor allem eins: Wann kommt es für den PC? Stand 23. November 2026 lautet die ehrliche Antwort: Rockstar hat weder eine PC-Version noch ein Datum oder auch nur einen Zeitraum angekündigt.",
+      "Update vom 3. Dezember 2026: Take-Twos neueste Takedown-Schreiben gegen inoffizielle PC-Ports auf GitHub sprechen von \"Take-Twos kommerziellem Release\" einer PC-Version. Das ist der erste offizielle Hinweis, dass eine PC-Fassung kommt, ein Datum oder Zeitraum fehlt aber weiterhin. Mehr dazu in unserem Artikel zu den Takedown-Schreiben.",
       "## Was offiziell ist",
       "- GTA 6 ist am 19. November 2026 nur für PS5 und Xbox Series X|S erschienen",
-      "- Eine PC-Version, ein Datum oder ein Zeitraum sind nicht angekündigt",
+      "- Eine PC-Version, ein Datum oder ein Zeitraum sind nicht angekündigt. Take-Twos Takedown-Schreiben vom 1. Dezember erwähnen nur einen künftigen kommerziellen PC-Release",
       "- Take-Two-Chef Strauss Zelnick hat im Mai 2026 bei Bloomberg gesagt, dass Rockstar GTA-Spiele meist zuerst auf Konsolen bringt, für die Kern-Fans. Ein PC-Datum hat er nicht genannt",
       "## Was die Berichte sagen",
       "Mehrere Seiten berufen sich auf einen Bericht von GamesBeat, nach dem Rockstar laut Branchenquellen einen PC-Release im ersten Quartal 2027 anpeilt. Bestätigt hat Rockstar das nicht, also ist das ein Bericht und kein Termin. Zum Vergleich: GTA V hat rund anderthalb Jahre gebraucht, bis es nach den Konsolen auf dem PC erschien. Eine PC-Version Anfang 2027 wäre für Rockstar also ungewöhnlich schnell.",

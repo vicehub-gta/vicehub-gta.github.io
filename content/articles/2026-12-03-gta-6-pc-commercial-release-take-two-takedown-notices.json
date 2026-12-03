@@ -1,0 +1,60 @@
+{
+  "slug": "gta-6-pc-commercial-release-take-two-takedown-notices",
+  "title": "GTA 6 on PC: Take-Two's own takedown notices now mention a \"commercial release\"",
+  "category": "news",
+  "date": "2026-12-03",
+  "order": 50,
+  "summary": "Take-Two has filed a new wave of copyright takedowns against unofficial GTA 6 PC ports on GitHub, and the notices refer to \"Take-Two's commercial release\" of a PC build. It is the closest thing to an official PC confirmation so far, but there is still no date.",
+  "body": [
+    "GTA 6 is still a PS5 and Xbox Series X|S game, but the PC question got a little more interesting this week. On 1 December, Take-Two filed 11 new DMCA takedown notices on GitHub, and the wording in them points at a real PC version.",
+    "## What happened",
+    "- 10 of the 11 notices target unofficial GTA 6 PC port projects, according to GamesRadar, which checked GitHub's public DMCA log",
+    "- GamesRadar counts more than 7,800 repositories hit, once you add up the original projects and all their forks",
+    "- The notices say unauthorized third parties obtained and shared console builds of the game",
+    "- They also mention \"Take-Two's commercial release\" of a PC build. GamesRadar calls this the first official acknowledgement of a PC version",
+    "## This is the second wave",
+    "On 24 November, Take-Two already hit Leonida, the best-known unofficial PC port, with a takedown that removed a network of 3,007 repositories. PC Guide and TweakTown both reported that the notice called the project's \"bring your own files\" instruction misleading, and TweakTown says it also cited Rockstar's ban on reverse engineering. The project lead stepped away afterwards.",
+    "## What it does not tell us",
+    "- No PC release date and no release window",
+    "- No official PC announcement from Rockstar. The game is still not listed for PC",
+    "- Take-Two boss Strauss Zelnick said in September that PC is becoming more and more important to the company, but gave no timing",
+    "For comparison, GTA V took about 19 months to reach PC after its console launch.",
+    "## Stay away from unofficial PC builds",
+    "These ports run on leaked files, they are being taken down one by one, and many \"GTA 6 PC download\" links are simply malware. If you want to play now, the only real way is PS5 or Xbox Series X|S. We will post the moment Rockstar announces the PC version officially."
+  ],
+  "sources": [
+    {
+      "label": "GamesRadar+, GTA 6 PC \"commercial release\" mentioned by Take-Two in takedowns, 2 Dec 2026",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
+    },
+    {
+      "label": "PC Guide, Unofficial GTA 6 PC port and over 3,000 repositories taken down, 25 Nov 2026",
+      "url": "https://www.pcguide.com/news/unofficial-gta-6-pc-port-and-over-3000-repositories-taken-down-as-take-two-takes-action/"
+    },
+    {
+      "label": "TweakTown, GTA 6 PC port takedown confirmed, Take-Two cites Rockstar's ban on reverse engineering",
+      "url": "https://www.tweaktown.com/news/114877/gta-6-pc-port-takedown-confirmed-take-two-cites-rockstars-ban-on-reverse-engineering/index.html"
+    }
+  ],
+  "de": {
+    "title": "GTA 6 für PC: Take-Twos eigene Takedown-Schreiben sprechen jetzt von einem \"kommerziellen Release\"",
+    "summary": "Take-Two hat eine neue Welle von Urheberrechts-Takedowns gegen inoffizielle GTA-6-PC-Ports auf GitHub losgeschickt. In den Schreiben ist von \"Take-Twos kommerziellem Release\" einer PC-Version die Rede. Näher an einer offiziellen PC-Bestätigung waren wir bisher nicht, ein Datum gibt es aber weiterhin nicht.",
+    "body": [
+      "GTA 6 gibt es weiterhin nur für PS5 und Xbox Series X|S. Diese Woche ist die PC-Frage aber spannender geworden: Am 1. Dezember hat Take-Two 11 neue DMCA-Takedowns auf GitHub eingereicht, und die Formulierung darin deutet auf eine echte PC-Version hin.",
+      "## Was passiert ist",
+      "- 10 der 11 Schreiben richten sich gegen inoffizielle GTA-6-PC-Ports, so GamesRadar nach einem Blick ins öffentliche DMCA-Verzeichnis von GitHub",
+      "- Laut GamesRadar sind über 7.800 Repositories betroffen, wenn man Originalprojekte und alle Kopien (Forks) zusammenzählt",
+      "- In den Schreiben steht, dass Unbefugte Konsolen-Builds des Spiels beschafft und verbreitet haben",
+      "- Außerdem ist von \"Take-Twos kommerziellem Release\" einer PC-Version die Rede. GamesRadar nennt das die erste offizielle Bestätigung, dass es eine PC-Fassung geben wird",
+      "## Das ist schon die zweite Welle",
+      "Schon am 24. November hatte Take-Two Leonida erwischt, den bekanntesten inoffiziellen PC-Port. Dabei verschwand ein Netzwerk aus 3.007 Repositories. PC Guide und TweakTown berichten übereinstimmend, dass das Schreiben den Hinweis \"bring deine eigenen Dateien mit\" als irreführend bezeichnet. Laut TweakTown verweist es außerdem auf Rockstars Verbot von Reverse Engineering. Der Projektleiter hat sich danach zurückgezogen.",
+      "## Was wir weiterhin nicht wissen",
+      "- Kein PC-Releasedatum und kein Zeitfenster",
+      "- Keine offizielle PC-Ankündigung von Rockstar. Das Spiel ist für PC weiterhin nicht gelistet",
+      "- Take-Two-Chef Strauss Zelnick sagte im September, PC werde für das Unternehmen immer wichtiger, nannte aber keinen Zeitpunkt",
+      "Zum Vergleich: GTA V kam rund 19 Monate nach dem Konsolen-Start auf den PC.",
+      "## Finger weg von inoffiziellen PC-Versionen",
+      "Diese Ports laufen mit geleakten Dateien, sie werden nach und nach gelöscht, und viele \"GTA 6 PC Download\"-Links sind schlicht Schadsoftware. Wer jetzt spielen will, braucht PS5 oder Xbox Series X|S. Sobald Rockstar die PC-Version offiziell ankündigt, liest du es hier."
+    ]
+  }
+}
