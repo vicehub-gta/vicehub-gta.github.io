@@ -1,0 +1,62 @@
+{
+  "slug": "gta-6-scams-fake-pc-download-cloud-gaming-crypto-warning",
+  "title": "GTA 6 scam warning: fake PC versions, cloud gaming sites and crypto tokens are stealing passwords and card data",
+  "category": "news",
+  "date": "2026-12-08",
+  "order": 60,
+  "summary": "Three weeks after launch, GTA 6 has become one of the biggest lures for online scams. Security researchers found 36 malicious sites in a 10-minute search. Here is what the scams look like and how to stay safe.",
+  "body": [
+    "GTA 6 is the biggest game in the world right now, and criminals know it. A report published on 7 December by the security firm Flare on BleepingComputer calls GTA VI \"a widely exploited cybercrime lure\". By 1 December, a search of just 10 minutes turned up 36 malicious or highly suspicious websites built around the game.",
+    "## The scams that are out there",
+    "- Fake PC versions: sites promise a small \"native build\" for Windows or macOS, show a fake progress bar and fake license checks, then install malware that downloads even more malware",
+    "- Fake cloud gaming: paid \"play GTA 6 on your phone or PC\" subscriptions. One Android app simply harvested credit card numbers, another site streamed four prerecorded videos and called it live gameplay",
+    "- Crypto cons: a \"$GTA6\" token presale with a wallet-connect button and shops offering \"50% off, pay with crypto\"",
+    "- Phishing kits: fake Rockstar Social Club logins that collect your password, card or PayPal details, wallet keys and even your six-digit 2FA code",
+    "- Fake PS5 emulators on GitHub: researchers linked 124 malicious repositories to 59 accounts. The payload turns off parts of Microsoft Defender before installing remote-control malware",
+    "Files named \"GTAVI\" or \"GTA VI\" also carried password stealers such as Vidar and Blank Grabber, plus XWorm, which records keystrokes and takes screenshots.",
+    "## How to stay safe",
+    "- GTA 6 is only on PS5 and Xbox Series X|S. There is no official PC, Mac, mobile or cloud version, so every download claiming otherwise is fake",
+    "- Buy only from the PlayStation Store, the Xbox Store, Rockstar or a known retailer, and type the address yourself",
+    "- Ignore crypto-only payments, giant discounts and \"free copy\" surveys",
+    "- Never enter your Rockstar, PlayStation or Xbox login on a site you reached through an ad or a DM",
+    "- Avoid cheat tools and trainers from Discord servers or unknown websites",
+    "## Already clicked something?",
+    "McAfee's advice: disconnect from the internet, run a virus scan, then change your passwords from a clean device (Rockstar, PlayStation, Xbox, Steam and email first), turn on two-factor authentication and check your bank and crypto accounts."
+  ],
+  "sources": [
+    {
+      "label": "BleepingComputer (Flare), Grand Theft Access: how GTA VI became a lure in a cybercrime ecosystem, 7 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+    },
+    {
+      "label": "VGTimes, GTA VI has become a cybercrime lure for scams, phishing and malware",
+      "url": "https://vgtimes.com/gaming-news/177061-gta-vi-has-become-a-cybercrime-lure-for-scams-phishing-and-malware.html"
+    },
+    {
+      "label": "McAfee, GTA 6 is here. So are the scams, 19 Nov 2026",
+      "url": "https://www.mcafee.com/blogs/?p=233197"
+    }
+  ],
+  "de": {
+    "title": "Achtung, GTA-6-Betrug: Fake-PC-Versionen, Cloud-Gaming-Seiten und Krypto-Token klauen Passwörter und Kartendaten",
+    "summary": "Drei Wochen nach dem Launch ist GTA 6 einer der größten Köder für Online-Betrug. Sicherheitsforscher haben in nur 10 Minuten 36 schädliche Seiten gefunden. So sehen die Maschen aus und so schützt du dich.",
+    "body": [
+      "GTA 6 ist gerade das größte Spiel der Welt, und das wissen auch Kriminelle. Ein Bericht der Sicherheitsfirma Flare, am 7. Dezember auf BleepingComputer erschienen, nennt GTA VI einen \"weit verbreiteten Köder für Cyberkriminalität\". Schon bis zum 1. Dezember fand eine Suche von gerade mal 10 Minuten 36 schädliche oder hochverdächtige Webseiten rund um das Spiel.",
+      "## Diese Maschen sind unterwegs",
+      "- Fake-PC-Versionen: Seiten versprechen eine kleine \"native Version\" für Windows oder macOS, zeigen einen falschen Ladebalken und eine falsche Lizenzprüfung und installieren dann Schadsoftware, die noch mehr Schadsoftware nachlädt",
+      "- Fake-Cloud-Gaming: kostenpflichtige Abos nach dem Motto \"GTA 6 auf Handy oder PC spielen\". Eine Android-App hat einfach nur Kreditkartennummern abgegriffen, eine andere Seite hat vier aufgezeichnete Videos als Live-Gameplay verkauft",
+      "- Krypto-Abzocke: ein Vorverkauf für einen \"$GTA6\"-Token mit \"Wallet verbinden\"-Button und Shops mit \"50 % Rabatt bei Zahlung in Krypto\"",
+      "- Phishing-Baukästen: gefälschte Rockstar-Social-Club-Logins, die dein Passwort, Karten- oder PayPal-Daten, Wallet-Schlüssel und sogar deinen sechsstelligen 2FA-Code abfangen",
+      "- Fake-PS5-Emulatoren auf GitHub: Forscher haben 124 schädliche Repositorys 59 Konten zugeordnet. Die Software schaltet Teile des Microsoft Defender ab und installiert dann Fernsteuerungs-Malware",
+      "Dazu kommen Dateien namens \"GTAVI\" oder \"GTA VI\", in denen Passwort-Diebe wie Vidar und Blank Grabber steckten, außerdem XWorm, das Tastatureingaben mitschneidet und Screenshots macht.",
+      "## So schützt du dich",
+      "- GTA 6 gibt es nur für PS5 und Xbox Series X|S. Eine offizielle Version für PC, Mac, Handy oder Cloud existiert nicht, jeder Download, der etwas anderes verspricht, ist Fake",
+      "- Kauf nur im PlayStation Store, im Xbox Store, bei Rockstar oder bei bekannten Händlern und tipp die Adresse selbst ein",
+      "- Finger weg von reiner Krypto-Zahlung, Mega-Rabatten und Umfragen für ein \"Gratis-Spiel\"",
+      "- Gib deinen Rockstar-, PlayStation- oder Xbox-Login nie auf einer Seite ein, auf die du über Werbung oder eine DM gekommen bist",
+      "- Lass die Finger von Cheat-Tools und Trainern aus Discord-Servern oder von unbekannten Seiten",
+      "## Schon draufgeklickt?",
+      "McAfee rät: Internet trennen, Virenscan laufen lassen, dann von einem sauberen Gerät aus die Passwörter ändern (zuerst Rockstar, PlayStation, Xbox, Steam und E-Mail), Zwei-Faktor-Anmeldung einschalten und Bank- und Krypto-Konten auf komische Buchungen prüfen."
+    ]
+  }
+}
