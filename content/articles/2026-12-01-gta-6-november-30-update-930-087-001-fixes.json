@@ -32,17 +32,37 @@
     "- Losing oxygen too fast with scuba gear",
     "## What to do after updating",
     "- If the Catering Truck mission shows up twice for you, close the game completely and start it again. Rockstar says a full relaunch after the update fixes it",
+    "- Update 9 December: the 8 December patch now fixes the duplicate Fully Catered mission and its crash on completion for good, see our December 8 update article",
     "- If a mission never appeared before, load your save and check the map again",
     "- Keep saving manually before big missions. The patch does not bring back progress you lost before it",
     "## What it does not change",
     "The notes do not touch unlock requirements and do not add paid edition content for Standard Edition owners. PlayDay also reports that an Xbox workaround for an unlocked frame rate no longer seems to work after this patch. Rockstar has not listed any known open issues yet."
   ],
   "sources": [
-    {"label": "Rockstar Support, GTA VI Title Update 930.087.001 notes (PS5, Xbox Series X|S)", "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"},
-    {"label": "PCQuest, GTA 6 new update launches November 30 with fixes for progress blocks and crashes, 30 Nov 2026", "url": "https://www.pcquest.com/gaming/gta-6-new-update-launches-november-30-2026-with-fixes-for-progress-blocks-and-crashes-12853623"},
-    {"label": "The Click, GTA 6 November 30 update: patch sizes and story fixes, 30 Nov 2026", "url": "https://www.theclick.gg/gta-6-november-30-update/"},
-    {"label": "PlayDay, GTA 6 November 30 update patch notes, 30 Nov 2026", "url": "https://playday.one/2026/11/30/gta-6-november-30-update-patch-notes/"},
-    {"label": "VICE, GTA 6 update 1.003.000 is live, 30 Nov 2026", "url": "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"}
+    {
+      "label": "Rockstar Support, GTA VI Title Update 930.087.001 notes (PS5, Xbox Series X|S)",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "label": "PCQuest, GTA 6 new update launches November 30 with fixes for progress blocks and crashes, 30 Nov 2026",
+      "url": "https://www.pcquest.com/gaming/gta-6-new-update-launches-november-30-2026-with-fixes-for-progress-blocks-and-crashes-12853623"
+    },
+    {
+      "label": "The Click, GTA 6 November 30 update: patch sizes and story fixes, 30 Nov 2026",
+      "url": "https://www.theclick.gg/gta-6-november-30-update/"
+    },
+    {
+      "label": "PlayDay, GTA 6 November 30 update patch notes, 30 Nov 2026",
+      "url": "https://playday.one/2026/11/30/gta-6-november-30-update-patch-notes/"
+    },
+    {
+      "label": "VICE, GTA 6 update 1.003.000 is live, 30 Nov 2026",
+      "url": "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"
+    },
+    {
+      "label": "Rockstar Support, GTAVI Title Update 930.087.001 Notes (December 8 additions)",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/"
+    }
   ],
   "de": {
     "title": "GTA-6-Update vom 30. November: Fixes für hängende Missionen, Wetter und Abstürze",
@@ -74,6 +94,7 @@
       "- Zu schneller Sauerstoffverlust mit Tauchausrüstung",
       "## Das solltest du nach dem Update tun",
       "- Taucht die Mission Catering Truck bei dir doppelt auf, beende das Spiel komplett und starte es neu. Laut Rockstar behebt ein kompletter Neustart nach dem Update das Problem",
+      "- Update 9. Dezember: Der Patch vom 8. Dezember behebt die doppelte Mission Fully Catered und ihren Absturz beim Abschluss jetzt endgültig, mehr dazu in unserem Artikel zum Update vom 8. Dezember",
       "- Ist eine Mission bei dir vorher nie erschienen, lad deinen Spielstand und schau nochmal auf die Karte",
       "- Speicher vor großen Missionen weiter von Hand. Fortschritt, den du vor dem Patch verloren hast, holt er nicht zurück",
       "## Was sich nicht ändert",

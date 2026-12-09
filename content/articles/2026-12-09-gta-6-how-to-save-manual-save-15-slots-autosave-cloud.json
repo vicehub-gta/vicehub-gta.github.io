@@ -1,0 +1,76 @@
+{
+  "slug": "gta-6-how-to-save-manual-save-15-slots-autosave-cloud",
+  "title": "How to save in GTA 6: manual saves anywhere, 15 slots, the prologue catch and why you need a backup",
+  "category": "tips",
+  "date": "2026-12-09",
+  "order": 62,
+  "summary": "GTA 6 lets you save almost anywhere, no bed needed. Here is the exact menu path, when saving is blocked, how the single autosave slot works and a simple save routine that protects your progress.",
+  "body": [
+    "With autosave bugs patched twice since launch and no mission replay in the game, your own saves are the only real safety net in GTA 6. The good news: saving is much easier than in GTA V.",
+    "## How to save manually",
+    "- Press Options (PS5) or Menu (Xbox Series X|S) to open the pause menu",
+    "- Go to the Game tab and pick Save Game",
+    "- Choose an empty slot or overwrite an old one",
+    "- Wait until the save is finished before you close the game",
+    "You do not need a safehouse or a bed. You can save almost anywhere in free roam. Load Game and New Game sit in the same Game tab.",
+    "## Slots",
+    "- 15 manual slots you can name by moment, for example chapter starts",
+    "- 1 extra autosave slot, which also shows up in the Load Game list",
+    "- The autosave slot is overwritten every time, so it only ever holds the latest state",
+    "## When you cannot save",
+    "- During the prologue: until the opening ends and Jason has his own place, only autosave works",
+    "- During an active mission: finish or quit the mission first",
+    "- After using cheats: cheats switch off saving and trophies for that session, so keep at least one clean save you never cheated on",
+    "## When autosave kicks in",
+    "Guides report autosaves after missions, after open-world events and after you get wasted or busted. Treat it as crash protection, not as a checkpoint system you can rely on.",
+    "## A simple save routine",
+    "- Save at the start and at the end of every chapter",
+    "- Save right before a heist or a big story choice. Missions cannot be replayed, so an old save is the only way back",
+    "- Save after you get a rare car or something expensive",
+    "- Rotate 3 to 4 slots instead of always overwriting the same one, so one broken save never costs you everything",
+    "## Cloud backup",
+    "- Xbox Series X|S syncs your saves to the cloud automatically",
+    "- On PS5 cloud saves need PlayStation Plus. Without it your saves only live on the console"
+  ],
+  "sources": [
+    {
+      "label": "International Business Times AU, How to save in GTA 6: 15 manual slots, autosave rules and the prologue catch",
+      "url": "https://www.ibtimes.com.au/gta-6-how-save-game-manual-autosave-1878933"
+    },
+    {
+      "label": "KeenGamer, How to save in GTA 6: manual saves, autosave and safehouses",
+      "url": "https://www.keengamer.com/articles/guides/how-to-save-in-gta-6-manual-saves-autosave-and-safehouses/"
+    }
+  ],
+  "de": {
+    "title": "Speichern in GTA 6: manuell fast überall, 15 Slots, der Haken im Prolog und warum du ein Backup brauchst",
+    "summary": "In GTA 6 speicherst du fast überall, ganz ohne Bett. Hier der genaue Weg im Menü, wann Speichern gesperrt ist, wie der eine Autosave-Slot funktioniert und eine einfache Routine, die deinen Fortschritt schützt.",
+    "body": [
+      "Der Autosave musste seit dem Launch schon zweimal gepatcht werden, und Missionen kannst du nicht wiederholen. Deine eigenen Spielstände sind in GTA 6 also dein einziges echtes Sicherheitsnetz. Die gute Nachricht: Speichern ist viel einfacher als in GTA V.",
+      "## So speicherst du manuell",
+      "- Drück Options (PS5) oder Menü (Xbox Series X|S), um das Pausemenü zu öffnen",
+      "- Geh in den Reiter Spiel und wähl Spiel speichern",
+      "- Nimm einen freien Slot oder überschreib einen alten",
+      "- Warte, bis das Speichern fertig ist, bevor du das Spiel schließt",
+      "Du brauchst weder Safehouse noch Bett. Im freien Spiel kannst du fast überall speichern. Spiel laden und Neues Spiel findest du im selben Reiter.",
+      "## Slots",
+      "- 15 manuelle Slots, die du zum Beispiel nach Kapitelanfängen belegen kannst",
+      "- 1 zusätzlicher Autosave-Slot, der auch in der Liste unter Spiel laden auftaucht",
+      "- Der Autosave-Slot wird jedes Mal überschrieben, er enthält also immer nur den neuesten Stand",
+      "## Wann du nicht speichern kannst",
+      "- Im Prolog: Bis die Eröffnung vorbei ist und Jason seine eigene Bude hat, gibt es nur den Autosave",
+      "- Während einer laufenden Mission: Erst die Mission beenden oder abbrechen",
+      "- Nach Cheats: Cheats schalten Speichern und Trophäen für diese Sitzung ab. Behalte also mindestens einen sauberen Spielstand, auf dem du nie gecheatet hast",
+      "## Wann der Autosave greift",
+      "Laut Guides speichert das Spiel automatisch nach Missionen, nach Events in der offenen Welt und nachdem du gestorben oder verhaftet worden bist. Sieh das als Schutz vor Abstürzen, nicht als Checkpoint-System, auf das du dich verlassen kannst.",
+      "## Eine einfache Speicher-Routine",
+      "- Speicher am Anfang und am Ende jedes Kapitels",
+      "- Speicher direkt vor einem Heist oder einer großen Story-Entscheidung. Missionen lassen sich nicht wiederholen, ein alter Spielstand ist der einzige Weg zurück",
+      "- Speicher, nachdem du ein seltenes Auto oder etwas Teures bekommen hast",
+      "- Wechsel zwischen 3 bis 4 Slots, statt immer denselben zu überschreiben. So kostet dich ein kaputter Spielstand nie alles",
+      "## Cloud-Backup",
+      "- Auf der Xbox Series X|S werden deine Spielstände automatisch in der Cloud gesichert",
+      "- Auf der PS5 brauchst du für Cloud-Speicher PlayStation Plus. Ohne liegen deine Spielstände nur auf der Konsole"
+    ]
+  }
+}
