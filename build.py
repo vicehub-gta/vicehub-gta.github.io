@@ -35,18 +35,18 @@ E = html.escape
 
 T = {
     "en": dict(
-        tagline="GTA 6 community hub", community="Community", premium="Premium",
+        tagline="GTA 6 community hub", community="Community", premium="Free guides",
         footer="Vice Hub by Rito GTA · fan-made guides, not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto is a trademark of Take-Two Interactive.",
         min="min", min_read="min read", locked="🔒 PREMIUM", updated="● updated daily",
         days=["MO", "TU", "WE", "TH", "FR", "SA", "SU"],
-        prem_label="VICE HUB PREMIUM", per_month=" / month", get_prem="See what's in Premium", cancel="Cancel anytime.",
-        perks=["Every GTA 6 secret one day before YouTube and TikTok", "14 confirmed card spots and 13 secret locations to tick off", "Day-1 money guide: every confirmed method, ranked by payout", "Only spots two guide sites agree on"],
+        prem_label="VICE HUB GUIDES", per_month=" / month", get_prem="Open the free guides", cancel="No sign-up, no payment.",
+        perks=["Every GTA 6 secret from our videos, with sources", "14 confirmed card spots and 13 secret locations to tick off", "Day-1 money guide: every confirmed method, ranked by payout", "Only spots two guide sites agree on"],
         kicker="GTA 6 · Vice City · Leonida", h1a="EVERYTHING GTA 6.", h1b="UPDATED DAILY.",
         lead_home="Hacks, tips, mission guides and rankings. Every fact linked to its source, no fake glitches, no spoilers in titles.",
         cd_label="GTA 6 unlocks in", cd_out="GTA 6 IS OUT NOW", cd_static="19 Nov 2026 · 00:00 your local time",
         cd_units=["d", "h", "m", "s"],
-        community_tile="Player tips, voted by you", latest="LATEST", band_h="GO PREMIUM FOR THE GOOD STUFF",
-        band_p="News and basic guides stay free forever. Premium is for the deep stuff: tested money methods, mission routes and hidden spots, added as we test them.",
+        community_tile="Player tips, voted by you", latest="LATEST", band_h="ALL GUIDES ARE FREE",
+        band_p="No paywall, no sign-up. Secrets, collectible spots and the money guide are open for everyone.",
         home_title="Vice Hub · Everything GTA 6, updated daily",
         cat_suffix=". New posts every day.", cat_empty="First guides land here on launch day.",
         cat_desc="Updated daily on Vice Hub.", more="MORE GUIDES", sources="Sources",
@@ -56,31 +56,31 @@ T = {
         post_tip_h="POST A TIP", post_tip_p="Takes 30 seconds. Pick a category, write your tip, done. Tips with the most 👍 land on this board.",
         share_tip="Share your tip", form_note="Opens a short form (free GitHub account needed).", by="by", anon="anonymous",
         com_title="GTA 6 Community Tips · Vice Hub", com_desc="Tips, glitches and secrets found by GTA 6 players. Vote for the best ones.",
-        prem_sub="Subscribe for 5 € / month", prem_vat="In Germany you pay about 5 € in total, VAT included (4.20 € plus 19 % VAT). Gumroad bills in US dollars and tax differs by country, so the amount can vary by a few cents.", prem_h="THE GOOD STUFF. 5 € / MONTH.",
-        prem_intro="Vice Hub stays free for news, launch info and basic tips. Premium unlocks the guides that take us hours of testing.",
+        prem_sub="Subscribe for 5 € / month", prem_vat="In Germany you pay about 5 € in total, VAT included (4.20 € plus 19 % VAT). Gumroad bills in US dollars and tax differs by country, so the amount can vary by a few cents.", prem_h="EVERYTHING FREE.",
+        prem_intro="All our guides are free now: secrets, collectible spots, secret locations and the money guide. No sign-up, no payment.",
         prem_perks=["🔑 Every GTA 6 secret one day before it goes up on YouTube and TikTok, with sources (#4 to #10 are already scheduled)", "📍 14 exact collectible card spots, confirmed by two guide sites, as a tick-off checklist", "👽 13 secret locations with exact places: Bigfoot, the UFO, Dexter's apartment, Cool Dog and more", "💰 The Day-1 money guide: every confirmed legit money method, ranked by payout", "🆓 Free for everyone: news, the map and the checklist of all safehouses and garages"],
         prem_status="Premium is not open yet. We take no payments and ask for no card details until it launches. Follow us to hear first:",
         prem_faq=[("What stays free?", "All news, launch facts, release times and basic tips. Only deep guides are Premium."),
                   ("Can I cancel?", "Yes, anytime. No minimum term."),
                   ("When does it open?", "Once the first real guides are tested after launch. We announce it on TikTok and YouTube.")],
         prem_faq_live=[("What do I get today?", "Everything in the list above. New secrets arrive one day before each video, new spots once a second guide site confirms them. We never add a spot we could not check."), ("How do I get in?", "Payment runs through Gumroad, Gumroad is the seller. Your access code is in your Gumroad receipt and library. Enter it once at vicehub-gta.github.io/premium/members/ and this device remembers it.")],
-        prem_title="Vice Hub Premium · 5 € / month", prem_desc="GTA 6 secrets one day early, confirmed collectible and secret locations to tick off, and the Day-1 money guide.",
+        prem_title="Free GTA 6 guides: secrets, spots, money · Vice Hub", prem_desc="GTA 6 secrets, confirmed collectible and secret locations to tick off, and the Day-1 money guide. All free.",
         nf_title="Not found · Vice Hub", nf_p="This page does not exist.", nf_btn="Back to the hub",
         switch="DE", switch_name="Deutsch",
     ),
     "de": dict(
-        tagline="GTA-6-Community-Hub", community="Community", premium="Premium",
+        tagline="GTA-6-Community-Hub", community="Community", premium="Gratis-Guides",
         footer="Vice Hub by Rito GTA · Fan-Guides, nicht verbunden mit oder unterstützt von Rockstar Games oder Take-Two Interactive. Grand Theft Auto ist eine Marke von Take-Two Interactive.",
         min="Min.", min_read="Min. Lesezeit", locked="🔒 PREMIUM", updated="● täglich neu",
         days=["MO", "DI", "MI", "DO", "FR", "SA", "SO"],
-        prem_label="VICE HUB PREMIUM", per_month=" / Monat", get_prem="Das steckt in Premium", cancel="Jederzeit kündbar.",
-        perks=["Jedes GTA-6-Secret einen Tag vor YouTube und TikTok", "14 bestätigte Karten-Fundorte und 13 Geheimnis-Orte zum Abhaken", "Tag-1-Geld-Guide: jede bestätigte Methode, sortiert nach Auszahlung", "Nur Fundorte, bei denen zwei Guide-Seiten übereinstimmen"],
+        prem_label="VICE HUB GUIDES", per_month=" / Monat", get_prem="Zu den Gratis-Guides", cancel="Ohne Anmeldung, ohne Bezahlung.",
+        perks=["Jedes GTA-6-Secret aus unseren Videos, mit Quellen", "14 bestätigte Karten-Fundorte und 13 Geheimnis-Orte zum Abhaken", "Tag-1-Geld-Guide: jede bestätigte Methode, sortiert nach Auszahlung", "Nur Fundorte, bei denen zwei Guide-Seiten übereinstimmen"],
         kicker="GTA 6 · Vice City · Leonida", h1a="ALLES ZU GTA 6.", h1b="JEDEN TAG NEU.",
         lead_home="Hacks, Tipps, Missionsguides und Rankings. Jeder Fakt mit Quelle, keine Fake-Glitches, keine Spoiler in Titeln.",
         cd_label="GTA 6 startet in", cd_out="GTA 6 IST DRAUSSEN", cd_static="19. Nov. 2026 · 00:00 Uhr deine Ortszeit",
         cd_units=["T", "h", "m", "s"],
-        community_tile="Spieler-Tipps, von euch gevotet", latest="NEU", band_h="PREMIUM FÜR DIE HARTEN SACHEN",
-        band_p="News und Basis-Guides bleiben für immer gratis. Premium ist für das Tiefe: getestete Geldmethoden, Missions-Routen und versteckte Orte, sobald sie getestet sind.",
+        community_tile="Spieler-Tipps, von euch gevotet", latest="NEU", band_h="ALLE GUIDES SIND GRATIS",
+        band_p="Keine Bezahlschranke, keine Anmeldung. Secrets, Fundorte und der Geld-Guide sind für alle offen.",
         home_title="Vice Hub · Alles zu GTA 6, jeden Tag neu",
         cat_suffix=". Jeden Tag neue Beiträge.", cat_empty="Die ersten Guides kommen am Launch-Tag.",
         cat_desc="Täglich neu auf Vice Hub.", more="MEHR GUIDES", sources="Quellen",
@@ -90,15 +90,15 @@ T = {
         post_tip_h="TIPP POSTEN", post_tip_p="Dauert 30 Sekunden. Kategorie wählen, Tipp schreiben, fertig. Tipps mit den meisten 👍 landen auf diesem Board.",
         share_tip="Tipp teilen", form_note="Öffnet ein kurzes Formular (kostenloses GitHub-Konto nötig).", by="von", anon="anonym",
         com_title="GTA-6-Community-Tipps · Vice Hub", com_desc="Tipps, Glitches und Geheimnisse von GTA-6-Spielern. Vote für die besten.",
-        prem_sub="Für 5 € / Monat abonnieren", prem_vat="In Deutschland zahlst du insgesamt rund 5 € inkl. MwSt. (4,20 € plus 19 % MwSt.). Gumroad rechnet in US-Dollar ab und die Steuer hängt vom Land ab, deshalb kann der Betrag um ein paar Cent abweichen.", prem_h="DIE HARTEN SACHEN. 5 € / MONAT.",
-        prem_intro="Vice Hub bleibt gratis für News, Launch-Infos und Basis-Tipps. Premium schaltet die Guides frei, für die wir stundenlang testen.",
+        prem_sub="Für 5 € / Monat abonnieren", prem_vat="In Deutschland zahlst du insgesamt rund 5 € inkl. MwSt. (4,20 € plus 19 % MwSt.). Gumroad rechnet in US-Dollar ab und die Steuer hängt vom Land ab, deshalb kann der Betrag um ein paar Cent abweichen.", prem_h="ALLES GRATIS.",
+        prem_intro="Alle unsere Guides sind jetzt gratis: Secrets, Sammelobjekt-Fundorte, Geheimnis-Orte und der Geld-Guide. Ohne Anmeldung, ohne Bezahlung.",
         prem_perks=["🔑 Jedes GTA-6-Secret einen Tag bevor es auf YouTube und TikTok kommt, mit Quellen (#4 bis #10 sind schon geplant)", "📍 14 genaue Sammelkarten-Fundorte, von zwei Guide-Seiten bestätigt, als Checkliste zum Abhaken", "👽 13 Geheimnis-Orte mit genauem Platz: Bigfoot, das UFO, Dexters Wohnung, Cool Dog und mehr", "💰 Der Tag-1-Geld-Guide: jede bestätigte legale Geldmethode, sortiert nach Auszahlung", "🆓 Für alle gratis: News, die Map und die Checkliste aller Unterkünfte und Garagen"],
         prem_status="Premium ist noch nicht offen. Bis zum Start nehmen wir kein Geld und fragen keine Kartendaten ab. Folge uns, dann erfährst du es zuerst:",
         prem_faq=[("Was bleibt gratis?", "Alle News, Launch-Fakten, Release-Zeiten und Basis-Tipps. Nur tiefe Guides sind Premium."),
                   ("Kann ich kündigen?", "Ja, jederzeit. Keine Mindestlaufzeit."),
                   ("Wann geht es los?", "Sobald nach dem Launch die ersten echten Guides getestet sind. Wir sagen es auf TikTok und YouTube an.")],
         prem_faq_live=[("Was bekomme ich heute?", "Alles aus der Liste oben. Neue Secrets kommen einen Tag vor jedem Video, neue Fundorte, sobald eine zweite Guide-Seite sie bestätigt. Wir tragen nichts ein, was wir nicht prüfen konnten."), ("Wie komme ich rein?", "Bezahlt wird über Gumroad, Gumroad ist der Verkäufer. Deinen Zugangscode findest du in der Gumroad-Quittung und Bibliothek. Einmal auf vicehub-gta.github.io/de/premium/members/ eingeben, dann merkt sich dein Gerät ihn.")],
-        prem_title="Vice Hub Premium · 5 € / Monat", prem_desc="GTA-6-Secrets einen Tag früher, bestätigte Fundorte und Geheimnis-Orte zum Abhaken und der Tag-1-Geld-Guide.",
+        prem_title="Gratis GTA-6-Guides: Secrets, Fundorte, Geld · Vice Hub", prem_desc="GTA-6-Secrets, bestätigte Fundorte und Geheimnis-Orte zum Abhaken und der Tag-1-Geld-Guide. Alles gratis.",
         nf_title="Nicht gefunden · Vice Hub", nf_p="Diese Seite gibt es nicht.", nf_btn="Zurück zum Hub",
         switch="EN", switch_name="English",
     ),
@@ -157,7 +157,7 @@ def page(lang, title, desc, path, body, og_type="website", alternates=True, acti
     legal = (f'<a href="{u("/impressum/", lang)}">{x["imp"]}</a><a href="{u("/datenschutz/", lang)}">{x["priv"]}</a>'
              if extras.legal_ok(CFG) else "")
     fnav = (f'<nav><a href="{u("/map/", lang)}">{x["map"]}</a><a href="{u("/buy/", lang)}">{x["buy"]}</a>'
-            f'<a href="{u("/community/", lang)}">Community</a><a href="{u("/premium/", lang)}">Premium</a>{legal}</nav>')
+            f'<a href="{u("/community/", lang)}">Community</a><a href="{u("/premium/", lang)}">{t['premium']}</a>{legal}</nav>')
     other = "de" if lang == "en" else "en"
     switch = (f'<a href="{u(path, other)}" class="lang" hreflang="{other}" title="{T[lang]["switch_name"]}" '
               f'onclick="try{{localStorage.setItem(\'lang\',\'{other}\')}}catch(e){{}}">{t["switch"]}</a>')
@@ -214,7 +214,7 @@ def thumb(c, lang, big=False):
 
 def card(a, lang):
     t = T[lang]
-    tag = f'<span class="lock">{t["locked"]}</span>' if a.get("premium") else f'<span class="muted">{minutes(a)} {t["min"]}</span>'
+    tag = f'<span class="lock">{t["locked"]}</span>' if False else f'<span class="muted">{minutes(a)} {t["min"]}</span>'
     la = loc(a, lang)
     return f"""<a class="card" href="{u('/a/' + a['slug'] + '/', lang)}">{thumb(a['category'], lang)}
 <h3>{E(la['title'])}</h3><p>{E(la['summary'])}</p><div class="row date"><span>{fmt(a['date'], lang)}</span>{tag}</div></a>"""
@@ -244,7 +244,7 @@ var dd=Math.floor(s/86400);el.textContent=(dd?dd+U[0]+' ':'')+p(Math.floor(s%864
 def premium_card(lang, compact=False):
     t = T[lang]
     perks = "" if compact else "<ul>" + "".join(f"<li>{p}</li>" for p in t["perks"]) + "</ul>"
-    return f"""<div class="prem"><div class="prem-top"><span>{t['prem_label']}</span><b>5 €<small>{t['per_month']}</small></b></div>
+    return f"""<div class="prem"><div class="prem-top"><span>{t['prem_label']}</span><b>{"GRATIS" if lang == "de" else "FREE"}</b></div>
 {perks}<a href="{u('/premium/', lang)}" class="btn-grad">{t['get_prem']}</a><p class="tiny">{t['cancel']}</p></div>"""
 
 
@@ -319,8 +319,7 @@ def build_lang(lang, arts, today, tips):
 
     for a in arts:
         la = loc(a, lang)
-        prem = a.get("premium")
-        # Premium: only a teaser goes into the HTML, the full guide never ships publicly.
+        prem = False  # Everything is free since 13.12.2026: the "premium" flag in article JSON is ignored.
         content = render_body(la["body"][:2] if prem else la["body"])
         if prem:
             content = f'<div class="locked">{content}<div class="fade"></div></div>{premium_card(lang)}'
@@ -353,29 +352,17 @@ def build_lang(lang, arts, today, tips):
 <div class="cgrid"><div>{tip_html}</div><div class="prem"><div class="prem-top"><span>{t['post_tip_h']}</span></div><p style="color:#e6d6f2">{t['post_tip_p']}</p><a class="btn-grad" style="display:block" href="{E(CFG['tip_url'])}" target="_blank" rel="noopener">{t['share_tip']}</a><p class="tiny">{t['form_note']}</p></div></div></section>"""
     write(f"{P}/community/", page(lang, t["com_title"], t["com_desc"], "/community/", com, active="community"))
 
-    checkout = CFG.get("checkout_url", "")
-    cta = (f'<a class="btn-grad big" href="{E(checkout)}" target="_blank" rel="noopener">{t["prem_sub"]}</a><p class="tiny">{t["prem_vat"]}</p>' if checkout else
-           f'<div class="note">{t["prem_status"]}</div><p class="soc big">{soc}</p>')
-    faq_items = t["prem_faq"][:2] + t["prem_faq_live"] if checkout else t["prem_faq"]
-    faq = "".join(f"<details><summary>{q}</summary><p>{a_}</p></details>" for q, a_ in faq_items)
-    members_link = (f'<p style="margin:14px 0 0"><a class="btn-ghost" href="{u("/premium/members/", lang)}">'
-                    f'{"🔑 Schon Mitglied? Zum Mitgliederbereich" if lang == "de" else "🔑 Already a member? Open the members area"}</a></p>'
-                    if checkout and places.vault() else "")
-    prem_body = f"""<section class="wrap narrow"><p class="kicker" style="padding-top:24px">Vice Hub Premium</p><h1 class="cat">{t['prem_h']}</h1>
-<p class="lead">{t['prem_intro']}</p>
-<ul class="perks">{''.join(f'<li>{p}</li>' for p in t['prem_perks'])}</ul>{cta}{members_link}<div class="faq">{faq}</div>
-{'' if checkout else extras.follow_box(CFG, lang)}</section>"""
+    # Ex Premium, free for everyone since 13.12.2026: the guides render directly on /premium/.
+    prem_body = places.members_page(lang, f'<p class="lead">{t["prem_intro"]}</p>') or f'<section class="wrap narrow"><h1 class="cat">{t["prem_h"]}</h1></section>'
     write(f"{P}/premium/", page(lang, t["prem_title"], t["prem_desc"], "/premium/", prem_body))
 
     x = X[lang]
     write(f"{P}/map/", page(lang, x["map_title"], x["map_desc"], "/map/", extras.map_page(CFG, lang, u, CFG["tip_url"]) +
                             places.checklist(lang, u) +
                             f'<section class="wrap">{extras.follow_box(CFG, lang)}</section>', active="map"))
-    mem = places.members_page(lang, checkout)
-    if mem:
-        pl = places.L[lang]
-        write(f"{P}/premium/members/", page(lang, pl["m_title"], pl["m_title"], "/premium/members/", mem)
-              .replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1))
+    # Old members-area link keeps working: same free guides, noindex.
+    write(f"{P}/premium/members/", page(lang, t["prem_title"], t["prem_desc"], "/premium/members/", prem_body)
+          .replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1))
     bfb = extras.bf_banner(lang, u) if extras.bf_active(today) else ""
     write(f"{P}/buy/", page(lang, x["buy_title"], x["buy_desc"], "/buy/",
                             (f'<section class="wrap narrow">{bfb}</section>' if bfb else "") + extras.buy_page(CFG, lang, u), active="buy"))

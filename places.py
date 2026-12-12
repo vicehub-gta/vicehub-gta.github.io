@@ -1,8 +1,8 @@
-"""Locations checklist (free, on /map/) and the Premium members page.
+"""Locations checklist (free, on /map/) and the free guides page (/premium/, ex Premium).
 
 Public data: content/places.json (safehouses, garages, collectible overview, secret teasers).
-Premium data: content/premium/vault.json, encrypted with tools/seal.py. The page decrypts it
-in the browser with the access code members get on Gumroad.
+Guides data: content/premium/free.json (plain JSON, free for everyone since 13.12.2026).
+content/premium/vault.json + tools/seal.py are the old encrypted Premium copy, no longer used.
 """
 import json
 from html import escape as E
@@ -17,19 +17,16 @@ L = {
         done="done", of="of", reset="Reset my ticks", src="Sources",
         safehouses="🏠 Safehouses", sh_note="You get these through the story, you can't buy homes.",
         garages_buy="🚗 Garages to buy", garages_story="🎁 Free story garages", garages_bonus="⭐ Edition and GTA+ garages",
-        collect="💎 Collectibles", collect_note="Counts and rewards are free. The exact spot of every item is in Premium.",
-        eggs="👽 Secrets and easter eggs", eggs_more="more secrets with exact spots in Premium",
+        collect="💎 Collectibles", collect_note="Counts and rewards below. The exact spot of every item is in the free guides.",
+        eggs="👽 Secrets and easter eggs", eggs_more="more secrets with exact spots in the free guides",
         price="Price", unlock="Unlock", reward="Reward", total="Total",
-        prem_cta="Unlock all spots in Premium",
-        # members page
-        m_title="Vice Hub Premium · Members", m_h="MEMBERS AREA",
-        m_lead="Enter the access code from your Gumroad receipt or library. It is checked on this device only.",
-        m_code="Access code", m_open="Open", m_bad="That code doesn't work. Copy it from your Gumroad library, without spaces.",
-        m_buy="No code yet?", m_buy_btn="Get Premium for 5 € / month", m_forget="Log out on this device",
-        m_tab_secrets="🔑 Secrets early", m_tab_spots="📍 All spots", m_tab_eggs="👽 Secrets map", m_tab_money="💰 Money guide",
-        m_secrets_lead="Every GTA 6 secret one day before it goes up on YouTube and TikTok, with sources.",
+        prem_cta="See all spots, free",
+        # free guides page (/premium/)
+        m_title="Vice Hub · Free GTA 6 guides", m_h="FREE GUIDES",
+        m_tab_secrets="🔑 Secrets", m_tab_spots="📍 All spots", m_tab_eggs="👽 Secrets map", m_tab_money="💰 Money guide",
+        m_secrets_lead="Every GTA 6 secret from our videos, with sources.",
         m_early="Early: public on", m_public="Public since", m_next="Next secret unlocks here on",
-        m_spots_lead="Exact spots for every collectible we could verify. Tick them off, progress is shared with the free map.",
+        m_spots_lead="Exact spots for every collectible we could verify. Tick them off, progress is shared with the map.",
         m_eggs_lead="Every secret that at least two guide sites place in the same spot.",
     ),
     "de": dict(
@@ -38,16 +35,13 @@ L = {
         done="erledigt", of="von", reset="Meine Haken löschen", src="Quellen",
         safehouses="🏠 Unterkünfte", sh_note="Die bekommst du über die Story, Häuser kaufen geht nicht.",
         garages_buy="🚗 Garagen zum Kaufen", garages_story="🎁 Gratis-Garagen aus der Story", garages_bonus="⭐ Editions- und GTA+-Garagen",
-        collect="💎 Sammelobjekte", collect_note="Anzahl und Belohnung sind gratis. Den genauen Fundort jedes Teils gibt es in Premium.",
-        eggs="👽 Geheimnisse und Easter Eggs", eggs_more="weitere Geheimnisse mit genauem Ort in Premium",
+        collect="💎 Sammelobjekte", collect_note="Anzahl und Belohnung stehen unten. Den genauen Fundort jedes Teils gibt es gratis in den Guides.",
+        eggs="👽 Geheimnisse und Easter Eggs", eggs_more="weitere Geheimnisse mit genauem Ort in den Gratis-Guides",
         price="Preis", unlock="Freischaltung", reward="Belohnung", total="Gesamt",
-        prem_cta="Alle Fundorte in Premium freischalten",
-        m_title="Vice Hub Premium · Mitglieder", m_h="MITGLIEDERBEREICH",
-        m_lead="Gib den Zugangscode aus deinem Gumroad-Kauf ein. Er wird nur auf diesem Gerät geprüft.",
-        m_code="Zugangscode", m_open="Öffnen", m_bad="Der Code passt nicht. Kopier ihn aus deiner Gumroad-Bibliothek, ohne Leerzeichen.",
-        m_buy="Noch keinen Code?", m_buy_btn="Premium für 5 € / Monat holen", m_forget="Auf diesem Gerät abmelden",
-        m_tab_secrets="🔑 Secrets vorab", m_tab_spots="📍 Alle Fundorte", m_tab_eggs="👽 Geheimnis-Orte", m_tab_money="💰 Geld-Guide",
-        m_secrets_lead="Jedes GTA-6-Secret einen Tag bevor es auf YouTube und TikTok kommt, mit Quellen.",
+        prem_cta="Alle Fundorte gratis ansehen",
+        m_title="Vice Hub · Gratis GTA-6-Guides", m_h="GRATIS-GUIDES",
+        m_tab_secrets="🔑 Secrets", m_tab_spots="📍 Alle Fundorte", m_tab_eggs="👽 Geheimnis-Orte", m_tab_money="💰 Geld-Guide",
+        m_secrets_lead="Jedes GTA-6-Secret aus unseren Videos, mit Quellen.",
         m_early="Vorab: öffentlich am", m_public="Öffentlich seit", m_next="Das nächste Secret erscheint hier am",
         m_spots_lead="Genaue Fundorte für jedes Sammelobjekt, das wir bestätigen konnten. Hak sie ab, der Fortschritt gilt auch auf der Gratis-Map.",
         m_eggs_lead="Jedes Geheimnis, das mindestens zwei Guide-Seiten am selben Ort sehen.",
@@ -61,7 +55,7 @@ def load():
 
 
 def vault():
-    p = ROOT / "content" / "premium" / "vault.json"
+    p = ROOT / "content" / "premium" / "free.json"
     return p.read_text(encoding="utf-8").strip() if p.exists() else ""
 
 
@@ -126,11 +120,7 @@ def checklist(lang, u):
 <p class="tiny" style="text-align:left;margin-top:12px"><button class="linkbtn" id="preset">{t['reset']}</button></p></section>{CK_JS}"""
 
 
-MEMBERS_JS = r"""<script>(function(){var V=__VAULT__,LANG='__LANG__',T=__T__,K='vh-pass';
-function b64(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})}
-async function dec(pw){var km=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
-var key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(V.salt),iterations:V.iter,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
-var pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(V.iv)},key,b64(V.ct));return JSON.parse(new TextDecoder().decode(pt))}
+MEMBERS_JS = r"""<script>(function(){var V=__VAULT__,LANG='__LANG__',T=__T__;
 function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function src(keys,map){return (keys||[]).filter(function(k){return map&&map[k]}).map(function(k){return '<a href="'+e(map[k][1])+'" target="_blank" rel="noopener">'+e(map[k][0])+'</a>'}).join(' · ')}
 function item(it,map){var how=it['how_'+LANG]||it[LANG]||'';return '<li><label class="ck"><input type="checkbox" data-id="'+e(it.id)+'"><span class="box"></span><span class="ckt"><b>'+e(it.name)+'</b><small class="area">📍 '+e(it.area)+'</small>'+(how?'<small>'+e(how)+'</small>':'')+'<small class="src">'+src(it.src,map)+'</small></span></label></li>'}
@@ -147,28 +137,21 @@ var spots=(D.collect||[]).map(function(c){return grp(e(c['name_'+LANG])+' <small
 var eggs='<ul class="cklist">'+D.eggs.items.map(function(i){return item(i,D.eggs.src)}).join('')+'</ul>';
 var mg=D.money[LANG];
 var tabs=[['s',T.m_tab_secrets,sec],['p',T.m_tab_spots,'<p class="lead">'+T.m_spots_lead+'</p>'+spots],['e',T.m_tab_eggs,'<p class="lead">'+T.m_eggs_lead+'</p>'+grp(T.m_tab_eggs,eggs,D.eggs.items.length)],['m',T.m_tab_money,'<h2 class="cat" style="font-size:34px">'+e(mg.title)+'</h2><div class="body">'+md(mg.body)+'</div>']];
-var out=document.getElementById('mout');out.innerHTML='<div class="mtabs">'+tabs.map(function(t,i){return '<button data-t="'+t[0]+'" class="'+(i?'':'on')+'">'+t[1]+'</button>'}).join('')+'</div>'+tabs.map(function(t,i){return '<div class="mpane" data-p="'+t[0]+'"'+(i?' hidden':'')+'>'+t[2]+'</div>'}).join('')+'<p class="tiny" style="margin-top:28px"><button class="linkbtn" id="mout-x">'+T.m_forget+'</button></p>';
+var out=document.getElementById('mout');out.innerHTML='<div class="mtabs">'+tabs.map(function(t,i){return '<button data-t="'+t[0]+'" class="'+(i?'':'on')+'">'+t[1]+'</button>'}).join('')+'</div>'+tabs.map(function(t,i){return '<div class="mpane" data-p="'+t[0]+'"'+(i?' hidden':'')+'>'+t[2]+'</div>'}).join('');
 out.querySelectorAll('.mtabs button').forEach(function(b){b.addEventListener('click',function(){out.querySelectorAll('.mtabs button').forEach(function(x){x.classList.toggle('on',x===b)});out.querySelectorAll('.mpane').forEach(function(p){p.hidden=p.dataset.p!==b.dataset.t})})});
-document.getElementById('mout-x').addEventListener('click',function(){try{localStorage.removeItem(K)}catch(x){}location.reload()});
-document.getElementById('mlogin').hidden=true;if(window.vhBind)vhBind(out)}
-async function go(pw,quiet){try{var D=await dec(pw.trim());try{localStorage.setItem(K,pw.trim())}catch(x){}render(D)}catch(x){if(!quiet)document.getElementById('merr').hidden=false}}
-document.getElementById('mform').addEventListener('submit',function(ev){ev.preventDefault();document.getElementById('merr').hidden=true;go(document.getElementById('mpw').value)});
-var saved=null;try{saved=localStorage.getItem(K)}catch(x){}if(saved)go(saved,true)})()</script>"""
+if(window.vhBind)vhBind(out)}
+render(V)})()</script>"""
 
 
-def members_page(lang, checkout):
+def members_page(lang, intro=""):
     t = L[lang]
     v = vault()
     if not v:
         return ""
     js = (MEMBERS_JS.replace("__VAULT__", v).replace("__LANG__", lang)
           .replace("__T__", json.dumps({k: t[k] for k in t if k.startswith("m_")}, ensure_ascii=False)))
-    return f"""<section class="wrap narrow"><p class="kicker" style="padding-top:24px">Vice Hub Premium</p><h1 class="cat">{t['m_h']}</h1>
-<div id="mlogin"><p class="lead">{t['m_lead']}</p>
-<form id="mform" class="mform"><label for="mpw">{t['m_code']}</label><input id="mpw" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="xxxx-xxxx-xxxx-0000">
-<button class="btn-grad" type="submit">{t['m_open']}</button></form><p class="note" id="merr" hidden>{t['m_bad']}</p>
-<p class="tiny" style="text-align:left;margin-top:22px">{t['m_buy']} <a href="{E(checkout)}" target="_blank" rel="noopener">{t['m_buy_btn']}</a></p></div>
-<div id="mout"></div></section>{CK_JS}{js}"""
+    return f"""<section class="wrap narrow"><p class="kicker" style="padding-top:24px">Vice Hub</p><h1 class="cat">{t['m_h']}</h1>
+{intro}<div id="mout"></div></section>{CK_JS}{js}"""
 
 
 CSS = """
