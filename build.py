@@ -382,6 +382,8 @@ def build():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
+    if (ROOT / "static").exists():  # standalone pages served as-is, e.g. /brauchich/
+        shutil.copytree(ROOT / "static", OUT, dirs_exist_ok=True)
     css = OUT / "assets" / "style.css"
     css.write_text(extras.CSS + places.CSS + css.read_text())
     (OUT / ".nojekyll").write_text("")
